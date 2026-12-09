@@ -24,7 +24,7 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">asterinas-book-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>asterinas-book-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/asterinas-book-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/asterinas-book-l10n">Crowdin</a> ·
@@ -34,7 +34,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">cargo-book-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>cargo-book-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/cargo-book-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/cargo-book-l10n">Crowdin</a> ·
@@ -44,7 +44,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">comprehensive-rust-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>comprehensive-rust-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/comprehensive-rust-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/comprehensive-rust-l10n">Crowdin</a> ·
@@ -54,7 +54,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">helix-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>helix-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/helix-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/helix-docs-l10n">Crowdin</a> ·
@@ -64,7 +64,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">just-prog-man-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>just-prog-man-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/just-prog-man-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/just-prog-man-l10n">Crowdin</a> ·
@@ -74,7 +74,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">lemmy-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>lemmy-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/lemmy-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/lemmy-docs-l10n">Crowdin</a> ·
@@ -84,7 +84,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">leptos-book-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>leptos-book-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/leptos-book-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/leptos-book-l10n">Crowdin</a> ·
@@ -94,7 +94,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">maturin-guide-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>maturin-guide-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/maturin-guide-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/maturin-guide-l10n">Crowdin</a> ·
@@ -104,7 +104,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">mdbook-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>mdbook-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/mdbook-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/mdbook-docs-l10n">Crowdin</a> ·
@@ -114,7 +114,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">nix-ref-man-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>nix-ref-man-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/nix-ref-man-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/nix-ref-man-l10n">Crowdin</a> ·
@@ -124,7 +124,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">prql-book-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>prql-book-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/prql-book-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/prql-book-l10n">Crowdin</a> ·
@@ -134,7 +134,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">pyo3-guide-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>pyo3-guide-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/pyo3-guide-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/pyo3-guide-l10n">Crowdin</a> ·
@@ -144,7 +144,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">redoxos-book-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>redoxos-book-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/redoxos-book-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/redoxos-book-l10n">Crowdin</a> ·
@@ -154,7 +154,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">rust-book-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>rust-book-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/rust-book-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/rust-book-l10n">Crowdin</a> ·
@@ -164,7 +164,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">rust-edition-guide-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>rust-edition-guide-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/rust-edition-guide-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/rust-edition-guide-l10n">Crowdin</a> ·
@@ -174,7 +174,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">rust-embedded-book-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>rust-embedded-book-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/rust-embedded-book-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/rust-embedded-book-l10n">Crowdin</a> ·
@@ -184,7 +184,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">rust-nomicon-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>rust-nomicon-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/rust-nomicon-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/rust-nomicon-l10n">Crowdin</a> ·
@@ -194,7 +194,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">rust-patterns-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>rust-patterns-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/rust-patterns-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/rust-patterns-l10n">Crowdin</a> ·
@@ -204,7 +204,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">rust-rfcs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>rust-rfcs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/rust-rfcs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/rust-rfcs-l10n">Crowdin</a> ·
@@ -214,7 +214,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">rust-style-guide-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>rust-style-guide-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/rust-style-guide-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/rust-style-guide-l10n">Crowdin</a> ·
@@ -224,7 +224,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">rustdoc-book-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>rustdoc-book-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/rustdoc-book-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/rustdoc-book-l10n">Crowdin</a> ·
@@ -234,7 +234,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">rustup-book-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>rustup-book-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/rustup-book-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/rustup-book-l10n">Crowdin</a> ·
@@ -244,7 +244,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">zed-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>zed-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/zed-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/zed-docs-l10n">Crowdin</a> ·
@@ -272,7 +272,7 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">appimage-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>appimage-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/appimage-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/appimage-docs-l10n">Crowdin</a> ·
@@ -282,7 +282,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">black-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>black-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/black-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/black-docs-l10n">Crowdin</a> ·
@@ -292,7 +292,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">clang-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>clang-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/clang-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/clang-docs-l10n">Crowdin</a> ·
@@ -302,7 +302,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">cmake-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>cmake-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/cmake-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/cmake-docs-l10n">Crowdin</a> ·
@@ -312,7 +312,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">conan-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>conan-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/conan-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/conan-docs-l10n">Crowdin</a> ·
@@ -322,7 +322,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">cuda-oxide-book-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>cuda-oxide-book-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/cuda-oxide-book-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/cuda-oxide-book-l10n">Crowdin</a> ·
@@ -332,7 +332,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">cutile-rs-book-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>cutile-rs-book-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/cutile-rs-book-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/cutile-rs-book-l10n">Crowdin</a> ·
@@ -342,7 +342,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">diataxis-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>diataxis-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/diataxis-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/diataxis-docs-l10n">Crowdin</a> ·
@@ -352,7 +352,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">discordpy-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>discordpy-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/discordpy-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/discordpy-docs-l10n">Crowdin</a> ·
@@ -362,7 +362,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">emscripten-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>emscripten-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/emscripten-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/emscripten-docs-l10n">Crowdin</a> ·
@@ -372,7 +372,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">fish-shell-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>fish-shell-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/fish-shell-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/fish-shell-docs-l10n">Crowdin</a> ·
@@ -382,7 +382,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">flatpak-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>flatpak-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/flatpak-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/flatpak-docs-l10n">Crowdin</a> ·
@@ -392,7 +392,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">furo-sphinx-theme-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>furo-sphinx-theme-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/furo-sphinx-theme-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/furo-sphinx-theme-docs-l10n">Crowdin</a> ·
@@ -402,7 +402,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">gazebosim-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>gazebosim-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/gazebosim-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/gazebosim-docs-l10n">Crowdin</a> ·
@@ -412,7 +412,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">highlightjs-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>highlightjs-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/highlightjs-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/highlightjs-docs-l10n">Crowdin</a> ·
@@ -422,7 +422,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">linux-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>linux-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/linux-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/linux-docs-l10n">Crowdin</a> ·
@@ -432,7 +432,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">litestar-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>litestar-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/litestar-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/litestar-docs-l10n">Crowdin</a> ·
@@ -442,7 +442,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">llvm-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>llvm-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/llvm-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/llvm-docs-l10n">Crowdin</a> ·
@@ -452,7 +452,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">llvm-libc-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>llvm-libc-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/llvm-libc-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/llvm-libc-docs-l10n">Crowdin</a> ·
@@ -462,7 +462,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">mlx-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>mlx-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/mlx-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/mlx-docs-l10n">Crowdin</a> ·
@@ -472,7 +472,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">nix-dev-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>nix-dev-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/nix-dev-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/nix-dev-docs-l10n">Crowdin</a> ·
@@ -482,7 +482,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">numpy-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>numpy-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/numpy-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/numpy-docs-l10n">Crowdin</a> ·
@@ -492,7 +492,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">pipx-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>pipx-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/pipx-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/pipx-docs-l10n">Crowdin</a> ·
@@ -502,7 +502,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">platformio-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>platformio-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/platformio-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/platformio-docs-l10n">Crowdin</a> ·
@@ -512,7 +512,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">poethepoet-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>poethepoet-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/poethepoet-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/poethepoet-docs-l10n">Crowdin</a> ·
@@ -522,7 +522,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">psutil-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>psutil-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/psutil-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/psutil-docs-l10n">Crowdin</a> ·
@@ -532,7 +532,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">psycopg3-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>psycopg3-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/psycopg3-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/psycopg3-docs-l10n">Crowdin</a> ·
@@ -542,7 +542,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">pybamm-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>pybamm-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/pybamm-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/pybamm-docs-l10n">Crowdin</a> ·
@@ -552,7 +552,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">pygments-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>pygments-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/pygments-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/pygments-docs-l10n">Crowdin</a> ·
@@ -562,7 +562,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">pygmt-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>pygmt-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/pygmt-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/pygmt-docs-l10n">Crowdin</a> ·
@@ -572,7 +572,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">pyodide-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>pyodide-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/pyodide-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/pyodide-docs-l10n">Crowdin</a> ·
@@ -582,7 +582,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">pytest-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>pytest-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/pytest-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/pytest-docs-l10n">Crowdin</a> ·
@@ -592,7 +592,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">python-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>python-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/python-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/python-docs-l10n">Crowdin</a> ·
@@ -602,7 +602,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">qemu-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>qemu-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/qemu-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/qemu-docs-l10n">Crowdin</a> ·
@@ -612,7 +612,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">qubesos-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>qubesos-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/qubesos-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/qubesos-docs-l10n">Crowdin</a> ·
@@ -622,7 +622,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">requests-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>requests-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/requests-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/requests-docs-l10n">Crowdin</a> ·
@@ -632,7 +632,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">ros2-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>ros2-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/ros2-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/ros2-docs-l10n">Crowdin</a> ·
@@ -642,7 +642,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">rtd-dev-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>rtd-dev-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/rtd-dev-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/rtd-dev-docs-l10n">Crowdin</a> ·
@@ -652,7 +652,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">rtd-user-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>rtd-user-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/rtd-user-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/rtd-user-docs-l10n">Crowdin</a> ·
@@ -662,7 +662,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">scrapy-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>scrapy-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/scrapy-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/scrapy-docs-l10n">Crowdin</a> ·
@@ -672,7 +672,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">setuptools-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>setuptools-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/setuptools-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/setuptools-docs-l10n">Crowdin</a> ·
@@ -682,7 +682,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">sglang-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>sglang-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/sglang-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/sglang-docs-l10n">Crowdin</a> ·
@@ -692,7 +692,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">skbuild-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>skbuild-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/skbuild-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/skbuild-docs-l10n">Crowdin</a> ·
@@ -702,7 +702,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">solidity-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>solidity-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/solidity-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/solidity-docs-l10n">Crowdin</a> ·
@@ -712,7 +712,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">spack-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>spack-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/spack-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/spack-docs-l10n">Crowdin</a> ·
@@ -722,7 +722,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">sphinx-design-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>sphinx-design-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/sphinx-design-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/sphinx-design-docs-l10n">Crowdin</a> ·
@@ -732,7 +732,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">sphinx-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>sphinx-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/sphinx-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/sphinx-docs-l10n">Crowdin</a> ·
@@ -742,7 +742,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">sphinxcontrib-rust-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>sphinxcontrib-rust-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/sphinxcontrib-rust-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/sphinxcontrib-rust-docs-l10n">Crowdin</a> ·
@@ -752,7 +752,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">syncthing-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>syncthing-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/syncthing-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/syncthing-docs-l10n">Crowdin</a> ·
@@ -762,7 +762,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">tilelang-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>tilelang-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/tilelang-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/tilelang-docs-l10n">Crowdin</a> ·
@@ -772,7 +772,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">ubuntu-desktop-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>ubuntu-desktop-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/ubuntu-desktop-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/ubuntu-desktop-docs-l10n">Crowdin</a> ·
@@ -782,7 +782,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">urllib3-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>urllib3-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/urllib3-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/urllib3-docs-l10n">Crowdin</a> ·
@@ -792,7 +792,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">vtk-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>vtk-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/vtk-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/vtk-docs-l10n">Crowdin</a> ·
@@ -802,7 +802,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">vyper-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>vyper-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/vyper-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/vyper-docs-l10n">Crowdin</a> ·
@@ -812,7 +812,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">xlwings-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>xlwings-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/xlwings-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/xlwings-docs-l10n">Crowdin</a> ·
@@ -822,7 +822,7 @@
       </div></td>
     </tr>
     <tr>
-      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">xonsh-shell-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id"><code>xonsh-shell-docs-l10n</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/xonsh-shell-docs-l10n">Preview</a> ·
         <a href="https://localizethedocs.crowdin.com/xonsh-shell-docs-l10n">Crowdin</a> ·
