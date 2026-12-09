@@ -762,6 +762,16 @@
       </div></td>
     </tr>
     <tr>
+      <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">ubuntu-desktop-docs-l10n</div></td>
+      <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
+        <a href="https://projects.localizethedocs.org/ubuntu-desktop-docs-l10n">Preview</a> ·
+        <a href="https://localizethedocs.crowdin.com/ubuntu-desktop-docs-l10n">Crowdin</a> ·
+        <a href="https://github.com/localizethedocs/ubuntu-desktop-docs-l10n">GitHub</a> ·
+        <a href="https://atomgit.com/localizethedocs/ubuntu-desktop-docs-l10n">AtomGit</a> ·
+        <a href="https://gitflic.ru/project/localizethedocs/ubuntu-desktop-docs-l10n">GitFlic</a>
+      </div></td>
+    </tr>
+    <tr>
       <td rowspan="1" colspan="1" align="left"   style="text-align: left;"  ><div class="project-id">urllib3-docs-l10n</div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center;"><div class="project-links">
         <a href="https://projects.localizethedocs.org/urllib3-docs-l10n">Preview</a> ·
